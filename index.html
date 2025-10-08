@@ -404,12 +404,12 @@
     <div class="container">
       <div class="header">
         <div class="header-top">
-          <h1>✈️ Simulador de Multiprogramación - Aeropuerto</h1>
+          <h1>Simulador de Multiprogramación - Aeropuerto</h1>
           <div class="time" id="time">0s</div>
         </div>
         <div class="controls">
-          <button class="btn-start" id="btnStart">▶️ Iniciar</button>
-          <button class="btn-reset" id="btnReset">🔄 Reiniciar</button>
+          <button class="btn-start" id="btnStart">Iniciar</button>
+          <button class="btn-reset" id="btnReset">Reiniciar</button>
           <div class="status" id="status">Proceso ejecutando: Ninguno</div>
         </div>
       </div>
@@ -650,10 +650,10 @@
             badgeText = "🔄 CPU";
           } else if (process.status === "taxiing") {
             badgeClass = "badge-taxiing";
-            badgeText = "🚕 TAXI";
+            badgeText = "TAXI";
           } else if (process.status === "takeoff") {
             badgeClass = "badge-takeoff";
-            badgeText = "🛫 DESP";
+            badgeText = "DESP";
           }
 
           const progressPercent =
@@ -846,12 +846,12 @@
         const btn = document.getElementById("btnStart");
 
         if (isRunning) {
-          btn.textContent = "⏸️ Pausar";
+          btn.textContent = "Pausar";
           btn.className = "btn-start";
           btn.style.background = "#dc2626";
           interval = setInterval(update, 1000);
         } else {
-          btn.textContent = "▶️ Iniciar";
+          btn.textContent = "Iniciar";
           btn.style.background = "#16a34a";
           clearInterval(interval);
         }
@@ -861,7 +861,7 @@
         isRunning = false;
         clearInterval(interval);
         const btn = document.getElementById("btnStart");
-        btn.textContent = "▶️ Iniciar";
+        btn.textContent = "Iniciar";
         btn.style.background = "#16a34a";
         initializeProcesses();
       });

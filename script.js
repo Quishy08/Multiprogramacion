@@ -169,9 +169,9 @@ function renderAirport() {
           process.currentBurstTimeLeft
         }s)`;
       } else if (process.status === "taxiing") {
-        statusText = "🚕 Taxeando a pista";
+        statusText = "Taxeando a pista";
       } else if (process.status === "takeoff") {
-        statusText = "🛫 Despegando";
+        statusText = "Despegando";
       } else {
         statusText = "⏳ En espera";
       }
@@ -199,10 +199,10 @@ function renderInfoPanel() {
       badgeText = "🔄 CPU";
     } else if (process.status === "taxiing") {
       badgeClass = "badge-taxiing";
-      badgeText = "🚕 TAXI";
+      badgeText = "TAXI";
     } else if (process.status === "takeoff") {
       badgeClass = "badge-takeoff";
-      badgeText = "🛫 DESP";
+      badgeText = "DESP";
     }
 
     const progressPercent = (process.currentBurst / process.totalBursts) * 100;
@@ -384,12 +384,12 @@ document.getElementById("btnStart").addEventListener("click", () => {
   const btn = document.getElementById("btnStart");
 
   if (isRunning) {
-    btn.textContent = "⏸️ Pausar";
+    btn.textContent = "Pausar";
     btn.className = "btn-start";
     btn.style.background = "#dc2626";
     interval = setInterval(update, 1000);
   } else {
-    btn.textContent = "▶️ Iniciar";
+    btn.textContent = "Iniciar";
     btn.style.background = "#16a34a";
     clearInterval(interval);
   }
@@ -399,7 +399,7 @@ document.getElementById("btnReset").addEventListener("click", () => {
   isRunning = false;
   clearInterval(interval);
   const btn = document.getElementById("btnStart");
-  btn.textContent = "▶️ Iniciar";
+  btn.textContent = "Iniciar";
   btn.style.background = "#16a34a";
   initializeProcesses();
 });
