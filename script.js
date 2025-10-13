@@ -57,7 +57,7 @@ function shuffle(array) {
   }
   return arr;
 }
-
+// Esta función inicializa los procesos con sus respectivos tiempos de burst y checklist
 function initializeProcesses() {
   processes = [];
   for (let i = 0; i < 10; i++) {
@@ -186,6 +186,8 @@ function renderInfoPanel() {
   const panel = document.getElementById("infoPanel");
   panel.innerHTML = "";
 
+  // cambiamos el icono dependiendo de lo que esta pasando con el proceso
+
   processes.forEach((process, index) => {
     const card = document.createElement("div");
     card.className = "process-card";
@@ -286,7 +288,7 @@ function update() {
       process.status = "waiting";
     }
   });
-
+  // aca actualizamos el estado de los procesos que estan taxiando o despegando
   processes.forEach((process) => {
     if (process.status === "taxiing") {
       if (process.taxiPhase === 0) {
@@ -350,6 +352,8 @@ function update() {
 
   currentProcess.currentBurstTimeLeft--;
   burstTimer = currentProcess.currentBurstTimeLeft;
+
+  // si el tiempo restante del burst es 0, pasamos al siguiente burst
 
   if (currentProcess.currentBurstTimeLeft <= 0) {
     const completedBurstTime =
