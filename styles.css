@@ -11,12 +11,12 @@ body {
   padding: 20px;
 }
 
-.container {
+.contenedor {
   max-width: 1400px;
   margin: 0 auto;
 }
 
-.header {
+.encabezado {
   background: rgba(17, 24, 39, 0.8);
   border-radius: 12px;
   padding: 20px;
@@ -24,7 +24,7 @@ body {
   border: 2px solid #374151;
 }
 
-.header-top {
+.encabezado-superior {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -36,13 +36,13 @@ h1 {
   font-size: 24px;
 }
 
-.time {
+.tiempo {
   color: white;
   font-size: 24px;
   font-family: monospace;
 }
 
-.controls {
+.controles {
   display: flex;
   gap: 10px;
 }
@@ -56,36 +56,36 @@ button {
   font-size: 14px;
 }
 
-.btn-start {
+.btn-iniciar {
   background: #16a34a;
   color: white;
 }
 
-.btn-start:hover {
+.btn-iniciar:hover {
   background: #15803d;
 }
 
-.btn-reset {
+.btn-reiniciar {
   background: #dc2626;
   color: white;
 }
 
-.btn-reset:hover {
+.btn-reiniciar:hover {
   background: #b91c1c;
 }
 
-.status {
+.estado {
   color: white;
   margin-left: auto;
 }
 
-.main-grid {
+.cuadricula-principal {
   display: grid;
   grid-template-columns: 2fr 1fr;
   gap: 20px;
 }
 
-.airport-view {
+.vista-aeropuerto {
   background: #4b5563;
   border-radius: 12px;
   border: 2px solid #374151;
@@ -94,7 +94,7 @@ button {
   overflow: hidden;
 }
 
-.runway {
+.pista {
   position: absolute;
   left: 80px;
   top: 0;
@@ -105,7 +105,7 @@ button {
   border-right: 4px solid white;
 }
 
-.runway-line {
+.linea-pista {
   width: 8px;
   height: 32px;
   background: white;
@@ -123,7 +123,7 @@ button {
   border-radius: 8px;
 }
 
-.gate {
+.puerta {
   position: absolute;
   width: 48px;
   height: 48px;
@@ -137,7 +137,7 @@ button {
   font-size: 12px;
 }
 
-.taxiway {
+.calle-rodaje {
   position: absolute;
   height: 8px;
   background: rgba(234, 179, 8, 0.6);
@@ -145,7 +145,7 @@ button {
   border-bottom: 1px solid #ca8a04;
 }
 
-.taxiway-main {
+.calle-rodaje-principal {
   position: absolute;
   left: 248px;
   top: 100px;
@@ -156,7 +156,7 @@ button {
   border-right: 2px solid #ca8a04;
 }
 
-.taxiway-runway {
+.calle-rodaje-pista {
   position: absolute;
   left: 160px;
   top: 598px;
@@ -167,7 +167,7 @@ button {
   border-bottom: 2px solid #ca8a04;
 }
 
-.plane {
+.avion {
   position: absolute;
   width: 40px;
   height: 40px;
@@ -175,11 +175,11 @@ button {
   z-index: 10;
 }
 
-.plane.executing {
+.avion.ejecutando {
   z-index: 50;
 }
 
-.plane-label {
+.etiqueta-avion {
   position: absolute;
   bottom: -20px;
   left: 50%;
@@ -192,7 +192,7 @@ button {
   white-space: nowrap;
 }
 
-.plane-status {
+.estado-avion {
   position: absolute;
   background: rgba(0, 0, 0, 0.8);
   color: white;
@@ -204,17 +204,17 @@ button {
   pointer-events: none;
 }
 
-.plane-glow {
+.resplandor-avion {
   position: absolute;
   width: 60px;
   height: 60px;
   border: 2px solid #fbbf24;
   border-radius: 50%;
   opacity: 0.6;
-  animation: glow 1s infinite;
+  animation: resplandor 1s infinite;
 }
 
-@keyframes glow {
+@keyframes resplandor {
   0%,
   100% {
     transform: scale(1);
@@ -226,12 +226,12 @@ button {
   }
 }
 
-.info-panel {
+.panel-info {
   max-height: 750px;
   overflow-y: auto;
 }
 
-.process-card {
+.tarjeta-proceso {
   background: #111827;
   border-radius: 8px;
   padding: 12px;
@@ -239,44 +239,44 @@ button {
   border: 2px solid;
 }
 
-.process-header {
+.encabezado-proceso {
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin-bottom: 8px;
 }
 
-.process-name {
+.nombre-proceso {
   color: white;
   font-weight: bold;
   font-size: 18px;
 }
 
-.status-badge {
+.insignia-estado {
   padding: 4px 8px;
   border-radius: 4px;
   font-size: 11px;
   font-weight: bold;
 }
 
-.badge-waiting {
+.insignia-esperando {
   background: #6b7280;
   color: white;
 }
-.badge-executing {
+.insignia-ejecutando {
   background: #16a34a;
   color: white;
 }
-.badge-taxiing {
+.insignia-taxeando {
   background: #2563eb;
   color: white;
 }
-.badge-takeoff {
+.insignia-despegando {
   background: #9333ea;
   color: white;
 }
 
-.progress-bar {
+.barra-progreso {
   width: 100%;
   height: 16px;
   background: #374151;
@@ -285,7 +285,7 @@ button {
   margin-bottom: 8px;
 }
 
-.progress-fill {
+.relleno-progreso {
   height: 100%;
   transition: width 0.3s;
 }
@@ -296,7 +296,7 @@ button {
   margin-bottom: 8px;
 }
 
-.checklist-item {
+.item-checklist {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -306,27 +306,27 @@ button {
   margin-bottom: 4px;
 }
 
-.checklist-item.completed {
+.item-checklist.completado {
   background: rgba(22, 163, 74, 0.3);
   color: #86efac;
 }
 
-.checklist-item.active {
+.item-checklist.activo {
   background: rgba(234, 179, 8, 0.3);
   color: #fde047;
-  animation: pulse 1s infinite;
+  animation: pulso 1s infinite;
 }
 
-.checklist-item.pending {
+.item-checklist.pendiente {
   background: rgba(55, 65, 81, 0.3);
   color: #9ca3af;
 }
 
-.checklist-item.completed span {
+.item-checklist.completado span {
   text-decoration: line-through;
 }
 
-@keyframes pulse {
+@keyframes pulso {
   0%,
   100% {
     opacity: 1;
@@ -336,39 +336,39 @@ button {
   }
 }
 
-.stats {
+.estadisticas {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 8px;
   font-size: 11px;
 }
 
-.stat-box {
+.caja-estadistica {
   padding: 8px;
   border-radius: 4px;
 }
 
-.stat-wait {
+.estadistica-espera {
   background: rgba(234, 179, 8, 0.5);
 }
-.stat-exec {
+.estadistica-ejecucion {
   background: rgba(22, 163, 74, 0.5);
 }
-.stat-remain {
+.estadistica-restante {
   background: rgba(37, 99, 235, 0.5);
 }
 
-.stat-label {
+.etiqueta-estadistica {
   color: rgba(255, 255, 255, 0.7);
 }
 
-.stat-value {
+.valor-estadistica {
   color: white;
   font-weight: bold;
   font-size: 14px;
 }
 
-.legend {
+.leyenda {
   position: absolute;
   bottom: 16px;
   right: 16px;
@@ -379,14 +379,14 @@ button {
   font-size: 11px;
 }
 
-.legend-item {
+.item-leyenda {
   display: flex;
   align-items: center;
   gap: 8px;
   margin-bottom: 4px;
 }
 
-.legend-color {
+.color-leyenda {
   width: 16px;
   height: 16px;
   border-radius: 2px;

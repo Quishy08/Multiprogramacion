@@ -8,48 +8,48 @@
   <link rel="stylesheet" href="styles.css" />
   <script src="script.js" defer></script>
   <body>
-    <div class="container">
-      <div class="header">
-        <div class="header-top">
+    <div class="contenedor">
+      <div class="encabezado">
+        <div class="encabezado-superior">
           <h1>Simulador de Multiprogramación - Aeropuerto</h1>
-          <div class="time" id="time">0s</div>
+          <div class="tiempo" id="tiempo">0s</div>
         </div>
-        <div class="controls">
-          <button class="btn-start" id="btnStart">Iniciar</button>
-          <button class="btn-reset" id="btnReset">Reiniciar</button>
-          <div class="status" id="status">Proceso ejecutando: Ninguno</div>
+        <div class="controles">
+          <button class="btn-iniciar" id="btnIniciar">Iniciar</button>
+          <button class="btn-reiniciar" id="btnReiniciar">Reiniciar</button>
+          <div class="estado" id="estado">Proceso ejecutando: Ninguno</div>
         </div>
       </div>
 
-      <div class="main-grid">
-        <div class="airport-view" id="airportView">
-          <div class="runway" id="runway"></div>
+      <div class="cuadricula-principal">
+        <div class="vista-aeropuerto" id="vistaAeropuerto">
+          <div class="pista" id="pista"></div>
           <div class="terminal"></div>
-          <div class="taxiway-main"></div>
-          <div class="taxiway-runway"></div>
+          <div class="calle-rodaje-principal"></div>
+          <div class="calle-rodaje-pista"></div>
 
-          <div class="legend">
+          <div class="leyenda">
             <div style="font-weight: bold; margin-bottom: 8px">Estado:</div>
-            <div class="legend-item">
-              <div class="legend-color" style="background: #6b7280"></div>
+            <div class="item-leyenda">
+              <div class="color-leyenda" style="background: #6b7280"></div>
               Esperando
             </div>
-            <div class="legend-item">
-              <div class="legend-color" style="background: #16a34a"></div>
+            <div class="item-leyenda">
+              <div class="color-leyenda" style="background: #16a34a"></div>
               Ejecutando
             </div>
-            <div class="legend-item">
-              <div class="legend-color" style="background: #2563eb"></div>
+            <div class="item-leyenda">
+              <div class="color-leyenda" style="background: #2563eb"></div>
               Taxeando
             </div>
-            <div class="legend-item">
-              <div class="legend-color" style="background: #9333ea"></div>
+            <div class="item-leyenda">
+              <div class="color-leyenda" style="background: #9333ea"></div>
               Despegando
             </div>
           </div>
         </div>
 
-        <div class="info-panel" id="infoPanel"></div>
+        <div class="panel-info" id="panelInfo"></div>
       </div>
     </div>
   </body>
